@@ -191,7 +191,7 @@ export function sectionHead({ no, label, title, light = false }) {
 </header>`;
 }
 
-export function page({ slug, title, description, body, home = false }) {
+export function page({ slug, title, description, body, home = false, head = '', bodyClass = '' }) {
   const full = home ? `Slipstream 11727 | FRC Team at North Creek High School` : `${title} | Slipstream 11727`;
   return `<!doctype html>
 <html lang="en">
@@ -211,9 +211,9 @@ export function page({ slug, title, description, body, home = false }) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,800;1,300&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
-<script>document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('ss-intro'))document.documentElement.classList.add('intro')}catch(e){}</script>
+${head}<script>document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('ss-intro'))document.documentElement.classList.add('intro')}catch(e){}</script>
 </head>
-<body class="${home ? 'is-home' : 'is-inner'}" data-page="${slug}">
+<body class="${home ? 'is-home' : 'is-inner'}${bodyClass ? ' ' + bodyClass : ''}" data-page="${slug}">
 ${home ? `<div class="intro-screen" aria-hidden="true"><div class="intro-screen__mark"><img src="img/brand/mark-color-light.png" width="900" height="430" alt=""><i></i><i></i><i></i></div></div>` : ''}
 ${header(slug + '.html')}
 <main id="main">

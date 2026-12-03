@@ -23,6 +23,8 @@
     const dark = canvas.dataset.flow === 'dark';
     const interactive = canvas.hasAttribute('data-interactive') && matchMedia('(hover: hover)').matches;
     const host = canvas.parentElement;
+    // optional data-auto="x,y": where the cars idle, as fractions of the canvas (default below)
+    const autoAt = (canvas.dataset.auto || '').split(',').map(Number).filter((n) => !isNaN(n));
     let w = 0, h = 0, dpr = 1, rows = [], running = false, raf = 0, t0 = 0, speed = 1, boost = 0;
     const lead = { x: 0, y: 0, tx: 0, ty: 0, R: 0 };
     const chase = { x: 0, y: 0, vx: 0, vy: 0, R: 0 };
@@ -46,7 +48,8 @@
 
     function auto(t) {
       // Lazy figure-eight on the right side of the canvas.
-      const cx = w * (dark ? 0.8 : 0.74), cy = h * (dark ? 0.6 : 0.4);
+      const cx = w * (autoAt.length === 2 ? autoAt[0] : dark ? 0.8 : 0.74);
+      const cy = h * (autoAt.length === 2 ? autoAt[1] : dark ? 0.6 : 0.4);
       lead.tx = cx + Math.cos(t * 0.00031) * w * 0.12;
       lead.ty = cy + Math.sin(t * 0.00062) * h * (dark ? 0.14 : 0.16);
     }

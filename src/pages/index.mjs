@@ -33,7 +33,7 @@ const sponsorChip = (s) =>
     ? `<span class="logo-chip"><img src="img/sponsors/${s.logo}" alt="${esc(s.name)}" loading="lazy"></span>`
     : `<span class="logo-chip logo-chip--text">${esc(s.name)}</span>`;
 
-const body = `
+export const heroHTML = `
 <section class="hero" data-hero>
   <canvas class="hero__flow" data-flow="light" data-interactive aria-hidden="true"></canvas>
 
@@ -62,10 +62,11 @@ const body = `
   </div>
 
   <p class="hero__hint" aria-hidden="true"><i></i>Move your cursor. You’re the lead car.</p>
-</section>
+</section>`;
 
-${marquee(['FRC Team 11727', 'Rookie season 2027', 'North Creek High School', 'Bothell, Washington', 'We move faster together', 'Est. 2026'], 'marquee--purple')}
+export const marqueeHTML = `${marquee(['FRC Team 11727', 'Rookie season 2027', 'North Creek High School', 'Bothell, Washington', 'We move faster together', 'Est. 2026'], 'marquee--purple')}`;
 
+export const rest = `
 <section class="who" id="who">
   <div class="who__bg" aria-hidden="true"><img src="img/photos/team-wide.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
   <div class="wrap">
@@ -238,6 +239,13 @@ ${marquee(['FRC Team 11727', 'Rookie season 2027', 'North Creek High School', 'B
   </div>
 </section>
 `;
+
+const body = `
+${heroHTML}
+
+${marqueeHTML}
+
+${rest}`;
 
 export default {
   home: true,

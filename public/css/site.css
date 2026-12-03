@@ -121,7 +121,12 @@ p + p, .lede + p { margin-top: 1.1em; }
 .btn .i { transition: transform 0.35s var(--ease); }
 .btn:hover .i { transform: translateX(4px); }
 .btn--sm { padding: 0.85em 1.2em 0.85em 1.4em; font-size: 0.68rem; }
-.btn--line { --bg: transparent; --fg: var(--purple); --hover: var(--purple); box-shadow: inset 0 0 0 2px var(--purple); clip-path: none; }
+/* slanted outline: purple base shows through as a 2px border around an inset paper fill */
+.btn--line { --bg: var(--purple); --fg: var(--purple); --hover: var(--purple); }
+.btn--line::after {
+  content: ''; position: absolute; inset: 0; z-index: -2; background: var(--paper);
+  clip-path: polygon(15.4px 2px, calc(100% - 2.6px) 2px, calc(100% - 15.4px) calc(100% - 2px), 2.6px calc(100% - 2px));
+}
 .btn--line:hover { color: #fff; }
 .btn--light { --bg: #fff; --fg: var(--purple); --hover: var(--orange); }
 .btn--light:hover { color: #fff; }

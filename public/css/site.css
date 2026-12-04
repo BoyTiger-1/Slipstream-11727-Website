@@ -309,7 +309,7 @@ blockquote.band__q, .vision__q { max-width: 30ch; }
 .soon p { max-width: 52ch; position: relative; }
 .soon b { display: block; font: 900 clamp(2rem, 5vw, 4rem)/1 var(--display); color: var(--purple); text-transform: uppercase; margin-bottom: 10px; }
 .soon__checker { position: absolute; right: -20px; bottom: -20px; width: 220px; height: 150px; color: var(--mist); background: var(--checker) 0 0 / 44px 44px; transform: skewX(-20deg); }
-.sec--mist .soon__checker { color: #fff; }
+.sec--mist .soon__checker { color: #fff; } 
 
 .embed { border: 1px solid var(--line); background: var(--mist); aspect-ratio: 16 / 10; }
 .embed iframe { width: 100%; height: 100%; border: 0; display: block; }

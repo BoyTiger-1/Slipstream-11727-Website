@@ -45,7 +45,7 @@ ${pageHero({
     </ul>
     <p class="note" data-reveal>Benefits for each tier are listed in the sponsorship packet below. If you want your sponsorship to go to a specific budget, we would be happy to arrange that.</p>
     <div class="row" data-reveal>
-      <a class="btn btn--solid" href="mailto:${team.email}?subject=Sponsoring%20Slipstream%2011727" data-magnet><span>Email ${team.email}</span>${icon.mail}</a>
+      <a class="btn btn--solid" href="mailto:${team.email}?subject=Sponsoring%20SlipStream%2011727" data-magnet><span>Email ${team.email}</span>${icon.mail}</a>
       ${btn('Open the sponsorship packet', links.sponsorPacket, { kind: 'line', external: true })}
     </div>
   </div>
@@ -55,7 +55,7 @@ ${pageHero({
   <div class="wrap">
     ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Everything in one PDF.' })}
     <div class="embed" data-reveal>
-      <iframe src="${links.sponsorPacketEmbed}" title="Slipstream sponsorship packet" loading="lazy" allow="autoplay"></iframe>
+      <iframe src="${links.sponsorPacketEmbed}" title="SlipStream sponsorship packet" loading="lazy" allow="autoplay"></iframe>
     </div>
   </div>
 </section>
@@ -102,7 +102,7 @@ ${pageHero({
     ${sectionHead({ no: '05', label: 'Team store', title: 'Merch is on the way.' })}
     <div class="soon" data-reveal>
       <div class="soon__checker" aria-hidden="true"></div>
-      <p><b>Soon</b> Slipstream shirts and stickers. Follow our Instagram to hear when the store opens.</p>
+      <p><b>Soon</b> SlipStream shirts and stickers. Follow our Instagram to hear when the store opens.</p>
     </div>
     <div class="row" data-reveal>${btn('Visit the store', links.store, { kind: 'line', external: true })}</div>
   </div>
@@ -112,6 +112,6 @@ ${pageHero({
 export default {
   title: 'Sponsor us',
   description:
-    'Sponsor FRC Team 11727 Slipstream. Sponsorship tiers, the sponsorship packet, donations through Give Lively and in-kind wishlists.',
+    'Sponsor FRC Team 11727 SlipStream. Sponsorship tiers, the sponsorship packet, donations through Give Lively and in-kind wishlists.',
   body,
 };

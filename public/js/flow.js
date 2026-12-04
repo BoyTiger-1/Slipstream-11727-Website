@@ -21,11 +21,13 @@
   function Flow(canvas) {
     const ctx = canvas.getContext('2d');
     const dark = canvas.dataset.flow === 'dark';
+    // optional data-no-bike: just the wind, straight lines, no cars to bend around
+    const bike = !canvas.hasAttribute('data-no-bike');
     const interactive = canvas.hasAttribute('data-interactive') && matchMedia('(hover: hover)').matches;
     const host = canvas.parentElement;
     // optional data-auto="x,y": where the cars idle, as fractions of the canvas (default below)
     const autoAt = (canvas.dataset.auto || '').split(',').map(Number).filter((n) => !isNaN(n));
-    let w = 0, h = 0, dpr = 1, rows = [], running = false, raf = 0, t0 = 0, speed = 1, boost = 0;
+    let w = 0, h = 0, dpr = 1, rows = [], running = false, raf = 0, t0 = 0, speed = 1, boost = 0, travel = 0;
     const lead = { x: 0, y: 0, tx: 0, ty: 0, R: 0 };
     const chase = { x: 0, y: 0, vx: 0, vy: 0, R: 0 };
     let pointer = null, lastScroll = scrollY;
@@ -64,8 +66,11 @@
       chase.x += chase.vx; chase.y += chase.vy;
 
       const ds = scrollY - lastScroll; lastScroll = scrollY;
-      boost += (Math.min(6, Math.abs(ds) * 0.25) - boost) * 0.1;
-      speed = 1 + boost;
+      // Scrolling nudges the wind up to ~30% faster, easing in and out.
+      boost += (Math.min(1, Math.abs(ds) * 0.04) - boost) * 0.06;
+      speed = 1 + boost * 0.3;
+      // advance by elapsed time so a speed change never makes the dashes jump
+      travel += dt * 0.16 * speed;
 
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, w, h);
@@ -73,10 +78,9 @@
 
       const base = dark ? '255,255,255' : PURPLE;
       const step = w < 700 ? 18 : 14;
-      const travel = t * 0.16;
       for (const row of rows) {
         const dyL = row.y - lead.y, dyC = row.y - chase.y;
-        const near = Math.abs(dyL) < lead.R * 3 || Math.abs(dyC) < chase.R * 3;
+        const near = bike && (Math.abs(dyL) < lead.R * 3 || Math.abs(dyC) < chase.R * 3);
         ctx.beginPath();
         if (!near) { ctx.moveTo(-10, row.y); ctx.lineTo(w + 10, row.y); }
         else {
@@ -94,13 +98,13 @@
         const tone = row.tone === 'o' ? ORANGE : row.tone === 't' ? TEAL : base;
         const strong = row.tone !== 'p';
         ctx.setLineDash([row.len, 330 - row.len]);
-        ctx.lineDashOffset = travel * (strong ? 1.5 : 1) * (1 + boost * 0.4) + row.phase + boost * 20;
+        ctx.lineDashOffset = travel * (strong ? 1.5 : 1) + row.phase;
         ctx.lineWidth = strong ? 2 : 1.4;
         ctx.strokeStyle = `rgba(${tone},${strong ? 0.85 : dark ? 0.42 : 0.4})`;
         ctx.stroke();
       }
       ctx.setLineDash([]);
-      cars();
+      if (bike) cars();
       if (running) raf = requestAnimationFrame(draw);
     }
 

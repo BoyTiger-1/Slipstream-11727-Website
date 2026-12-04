@@ -15,7 +15,7 @@ ${pageHero({
       <ul class="contacts" data-reveal>
         <li><a href="mailto:${team.email}">${icon.mail}<span><b>Email</b>${team.email}</span>${icon.arrow}</a></li>
         <li><a ${ext(links.instagram)}>${icon.instagram}<span><b>Instagram</b>@nchs_frc_11727</span>${icon.out}</a></li>
-        <li><a ${ext(links.youtube)}>${icon.youtube}<span><b>YouTube</b>Slipstream 11727</span>${icon.out}</a></li>
+        <li><a ${ext(links.youtube)}>${icon.youtube}<span><b>YouTube</b>SlipStream 11727</span>${icon.out}</a></li>
       </ul>
       <address class="addr" data-reveal>
         <b>FRC Team ${team.number}</b><br>
@@ -34,6 +34,6 @@ ${pageHero({
 
 export default {
   title: 'Contact',
-  description: 'Contact FRC Team 11727 Slipstream at North Creek High School, 3613 191st Place SE, Bothell, WA 98012.',
+  description: 'Contact FRC Team 11727 SlipStream at North Creek High School, 3613 191st Place SE, Bothell, WA 98012.',
   body,
 };

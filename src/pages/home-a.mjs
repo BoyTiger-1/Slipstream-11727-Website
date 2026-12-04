@@ -2,30 +2,71 @@
 // robot front and centre, the original wind-tunnel animation, headline
 // underneath, season band.
 import { rest } from './index.mjs';
-import { head, lead, ctas, switcher } from '../hero-test.mjs';
+import { head, lead, ctas, band, switcher } from '../hero-test.mjs';
 
-const band = ['Season 2027', 'FRC Team 11727', 'North Creek High School', 'Bothell, WA'];
-const bandRun = band.map((t) => `<span>${t}</span><i></i>`).join('');
+// Hero carousel: crossfades every 5 seconds. `pos` frames each photo in the very wide slanted box.
+const slides = [
+  { img: 'team-wide-xl.jpg', w: 1600, h: 752, pos: '50% 62%', alt: 'The SlipStream team gathered around their robot at PNW Block Party' },
+  // hero-*.jpg are wide crops made for this box
+  { img: 'hero-stands.jpg', w: 912, h: 380, pos: '50% 50%', alt: 'SlipStream members in the stands holding the team flag' },
+  { img: 'team-pit.jpg', w: 1600, h: 1200, pos: '50% 42%', alt: 'The SlipStream team in safety glasses at their pit beside the team banner' },
+  { img: 'hero-bumpers.jpg', w: 1600, h: 687, pos: '50% 30%', alt: 'Three SlipStream students with the 11727 bumpers they made' },
+  { img: 'venturi-lit.jpg', w: 1024, h: 576, pos: '50% 55%', alt: 'Venturi, our first robot, with its red 11727 bumpers and signal light on' },
+  { img: 'hero-booth.jpg', w: 1110, h: 500, pos: '50% 40%', alt: 'SlipStream students at an outreach booth beside the team banner' },
+];
+// Only the first photo loads with the page; the rest wait (data-src) until the page has finished
+// loading, so they don't slow down the first view. Hidden photos are aria-hidden so screen
+// readers only announce the one showing.
+const carousel = `<figure class="hA__photo" data-carousel>
+        ${slides
+          .map((s, i) =>
+            i === 0
+              ? `<img src="img/photos/${s.img}" width="${s.w}" height="${s.h}" alt="${s.alt}" style="object-position:${s.pos}" class="is-on" fetchpriority="high">`
+              : `<img data-src="img/photos/${s.img}" width="${s.w}" height="${s.h}" alt="${s.alt}" style="object-position:${s.pos}" aria-hidden="true">`
+          )
+          .join('\n        ')}
+        <div class="hA__dots">${slides.map((_, i) => `<button type="button" aria-label="Show photo ${i + 1}"${i === 0 ? ' aria-current="true"' : ''}></button>`).join('')}</div>
+      </figure>
+      <script>
+        (() => {
+          const f = document.querySelector('[data-carousel]');
+          const imgs = [...f.querySelectorAll('img')], dots = [...f.querySelectorAll('.hA__dots button')];
+          let i = 0, t;
+          const load = (img) => { if (img.dataset.src) { img.src = img.dataset.src; delete img.dataset.src; } };
+          const loadAll = () => imgs.forEach(load);
+          document.readyState === 'complete' ? loadAll() : addEventListener('load', loadAll, { once: true });
+          const show = (n) => {
+            imgs[i].classList.remove('is-on'); imgs[i].setAttribute('aria-hidden', 'true'); dots[i].removeAttribute('aria-current');
+            i = (n + imgs.length) % imgs.length;
+            load(imgs[i]);
+            imgs[i].classList.add('is-on'); imgs[i].removeAttribute('aria-hidden'); dots[i].setAttribute('aria-current', 'true');
+          };
+          const start = () => {
+            clearInterval(t);
+            if (!matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(() => show(i + 1), 5000);
+          };
+          dots.forEach((d, n) => d.addEventListener('click', () => { show(n); start(); }));
+          document.addEventListener('visibilitychange', () => (document.hidden ? clearInterval(t) : start()));
+          start();
+        })();
+      </script>`;
 
 const hero = `
 <section class="hv hA">
   <canvas class="hv__flow" data-flow="light" data-auto="0.5,0.8" data-interactive aria-hidden="true"></canvas>
   <div class="hA__wrap">
     <div class="hA__stage">
-      <figure class="hA__photo">
-        <img src="img/photos/team-wide-xl.jpg" width="1600" height="752" alt="The Slipstream team gathered around their robot at PNW Block Party" fetchpriority="high">
-      </figure>
-      <div class="hA__badge"><img src="img/brand/logo-color-dark-number.png" width="1200" height="750" alt="Slipstream, FRC Team 11727"></div>
+      ${carousel}
     </div>
     <div class="hA__foot">
-      <h1 class="hA__title"><span>We move faster because we move</span> <em>together<i>.</i></em></h1>
+      <h1 class="hA__title"><span>We move faster because we move</span> <em>together</em></h1>
       <div class="hA__copy">
         <p class="hv__lead">${lead}</p>
         ${ctas(false)}
       </div>
     </div>
   </div>
-  <div class="hv-band" aria-hidden="true"><div class="hv-band__run">${bandRun}${bandRun}${bandRun}${bandRun}</div></div>
+  ${band}
 </section>
 ${switcher('a')}
 `;
@@ -33,8 +74,9 @@ ${switcher('a')}
 export default {
   home: true,
   title: 'Home (hero test A)',
-  description: 'Hero test A for the Slipstream 11727 home page.',
+  description: 'Hero test A for the SlipStream 11727 home page.',
   head,
   bodyClass: 'hero-test hero-test--a',
+  lightFooter: true,
   body: hero + rest,
 };

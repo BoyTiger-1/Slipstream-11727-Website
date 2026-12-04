@@ -67,6 +67,6 @@ ${pageHero({
 export default {
   title: 'Our sponsors',
   description:
-    'The sponsors who back FRC Team 11727 Slipstream: Apple, Argosy Foundation, Boeing, Fluke, The Home Depot, Banner Bank, Triton Homes, Safeway and Fey & Grey Orthodontics.',
+    'The sponsors who back FRC Team 11727 SlipStream: Apple, Argosy Foundation, Boeing, Fluke, The Home Depot, Banner Bank, Triton Homes, Safeway and Fey & Grey Orthodontics.',
   body,
 };

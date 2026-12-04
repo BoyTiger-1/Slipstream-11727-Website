@@ -78,7 +78,7 @@ function header(current) {
   const mobile = nav
     .map(
       (n, i) => `<li style="--i:${i}">
-        <a class="menu__main" href="${n.href}"><span>0${i + 1}</span>${n.label}</a>
+        <a class="menu__main" href="${n.href}">${n.label}</a>
         ${
           n.items
             ? `<ul class="menu__sub">${n.items
@@ -93,8 +93,8 @@ function header(current) {
   return `<a class="skip" href="#main">Skip to content</a>
 <div class="lap" aria-hidden="true"><i></i></div>
 <header class="header" data-header>
-  <a class="brand" href="index.html" aria-label="Slipstream 11727 home">
-    <img src="img/brand/logo-color-dark.png" width="1200" height="658" alt="Slipstream">
+  <a class="brand" href="index.html" aria-label="SlipStream 11727 home">
+    <img src="img/brand/logo-color-dark.png" width="1200" height="658" alt="SlipStream">
   </a>
   <nav class="nav" aria-label="Main"><ul>${nav.map(item).join('')}</ul></nav>
   <div class="header__end">
@@ -114,21 +114,24 @@ function header(current) {
 </div>`;
 }
 
-function footer() {
-  return `<footer class="footer">
+/** light: white footer (purple wind lines, colour logo for white backgrounds). */
+function footer(light = false) {
+  return `<footer class="footer${light ? ' footer--light' : ''}">
+  <canvas class="footer__flow" data-flow="${light ? 'light' : 'dark'}" data-no-bike aria-hidden="true"></canvas>
   <div class="footer__top">
     <div class="footer__brand">
-      <img src="img/brand/logo-color-light-number.png" width="1200" height="752" alt="Slipstream 11727" loading="lazy">
+      <img src="img/brand/logo-color-${light ? 'dark' : 'light'}-number.png" width="1200" height="752" alt="SlipStream 11727" loading="lazy">
       <p>FRC Team ${team.number}<br>${team.school}<br>${team.street}<br>${team.city}</p>
       <a class="footer__mail" href="mailto:${team.email}">${team.email}</a>
+      <p class="footer__legal"><i>FIRST</i>® and FRC are trademarks of <i>FIRST</i>.</p>
     </div>
     <div class="footer__cols">
       <div>
         <h3>Connect</h3>
-        <ul>
-          <li><a ${ext(links.instagram)}>Instagram</a></li>
-          <li><a ${ext(links.youtube)}>YouTube</a></li>
-          <li><a href="mailto:${team.email}">Email</a></li>
+        <ul class="footer__social">
+          <li><a ${ext(links.instagram)}>${icon.instagram}<span>Instagram</span></a></li>
+          <li><a ${ext(links.youtube)}>${icon.youtube}<span>YouTube</span></a></li>
+          <li><a href="mailto:${team.email}">${icon.mail}<span>Email</span></a></li>
         </ul>
       </div>
       <div>
@@ -162,12 +165,7 @@ function footer() {
       </div>
     </div>
   </div>
-  <div class="footer__word" aria-hidden="true"><img src="img/brand/wordmark-white.png" width="1000" height="72" alt="" loading="lazy"></div>
-  <div class="footer__base">
-    <span>© ${new Date().getFullYear()} FRC Slipstream - ${team.number}</span>
-    <span>${team.coords}</span>
-    <span>Built by Slipstream students. <i>FIRST</i>® and FRC are trademarks of <i>FIRST</i>.</span>
-  </div>
+  <div class="footer__word" aria-hidden="true"></div>
 </footer>`;
 }
 
@@ -184,15 +182,15 @@ export function pageHero({ sector, title, lead, crumbs = [] }) {
 </section>`;
 }
 
-export function sectionHead({ no, label, title, light = false }) {
+export function sectionHead({ label, title, light = false }) {
   return `<header class="shead${light ? ' shead--light' : ''}">
-  <p class="kicker${light ? ' kicker--light' : ''}"><b>${no}</b><span>/</span>${label}</p>
+  <p class="kicker${light ? ' kicker--light' : ''}">${label}</p>
   <h2 class="shead__title" data-split>${title}</h2>
 </header>`;
 }
 
-export function page({ slug, title, description, body, home = false, head = '', bodyClass = '' }) {
-  const full = home ? `Slipstream 11727 | FRC Team at North Creek High School` : `${title} | Slipstream 11727`;
+export function page({ slug, title, description, body, home = false, head = '', bodyClass = '', lightFooter = false }) {
+  const full = home ? `SlipStream 11727 | FRC Team at North Creek High School` : `${title} | SlipStream 11727`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -219,7 +217,7 @@ ${header(slug + '.html')}
 <main id="main">
 ${body}
 </main>
-${footer()}
+${footer(lightFooter)}
 <script src="js/flow.js" defer></script>
 <script src="js/site.js" defer></script>
 </body>

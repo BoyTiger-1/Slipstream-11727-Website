@@ -1,11 +1,11 @@
 // ─────────────────────────────────────────────────────────────
-//  Slipstream 11727 — site content
+//  SlipStream 11727 — site content
 //  Edit this file to update links, sponsors, events and stats.
 //  Anything set to null renders as "Coming soon" on the site.
 // ─────────────────────────────────────────────────────────────
 
 export const team = {
-  name: 'Slipstream',
+  name: 'SlipStream',
   number: '11727',
   school: 'North Creek High School',
   street: '3613 191st Place SE',
@@ -112,7 +112,7 @@ export const teamValues = [
   },
   {
     title: 'Inclusive momentum',
-    body: 'Every voice matters in design, strategy, and decision-making. We know a stronger Slipstream comes from more people working together.',
+    body: 'Every voice matters in design, strategy, and decision-making. We know a stronger SlipStream comes from more people working together.',
   },
   {
     title: 'Shared wins, shared learning',
@@ -125,28 +125,21 @@ export const progress = [
   {
     when: '2026',
     title: 'Green flag',
-    body: 'Slipstream is founded at North Creek High School. New team, new season, building from scratch.',
+    body: 'SlipStream is founded at North Creek High School. New team, new season, building from scratch.',
     img: 'out-meeting.jpg',
   },
   {
     when: 'Sept 2026',
     title: 'Tryouts',
     body: 'Hardware, design, programming, business, media and outreach. No robotics experience required.',
-    img: 'out-jagcafe.jpg',
+    img: 'tryouts.jpg',
   },
   {
     when: 'Fall 2026',
     title: 'Venturi',
     body: 'Our first robot ever, built in three weeks from a kitbot and then re-motored, re-geared and netted.',
-    img: 'venturi-2.jpg',
+    img: 'venturi-lit.jpg',
     href: 'robots.html#venturi',
-  },
-  {
-    when: 'Off-season',
-    title: 'PNW Block Party',
-    body: 'Our first competition, hosted by 2910 Jack in the Bot. We learned how a real event runs.',
-    img: 'team-blockparty.jpg',
-    href: 'events.html#block-party',
   },
   {
     when: 'Off-season',
@@ -161,6 +154,13 @@ export const progress = [
     body: 'Shadowing Team 9450 in the pits and field-side, hosted by Bear Metal.',
     img: 'gg-queue.jpg',
     href: 'events.html#girls-gen',
+  },
+  {
+    when: 'Off-season',
+    title: 'PNW Block Party',
+    body: 'Our first competition with our own robot, Venturi, hosted by 2910 Jack in the Bot.',
+    img: 'team-blockparty.jpg',
+    href: 'events.html#block-party',
   },
   {
     when: 'In progress',
@@ -217,7 +217,7 @@ export const communityEvents = [
     id: 'rotary',
     name: 'Rotary event',
     tag: 'Community',
-    body: 'Introducing Slipstream to local Rotary members and the people who make community projects happen.',
+    body: 'Introducing SlipStream to local Rotary members and the people who make community projects happen.',
     img: 'out-barrels.jpg',
   },
   {

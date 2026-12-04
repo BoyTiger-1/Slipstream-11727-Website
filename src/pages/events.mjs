@@ -21,39 +21,14 @@ ${pageHero({
     <p class="lede" data-reveal>As a proud rookie FRC team we are embarking on an exciting journey of innovation, teamwork, and engineering excellence. We gained hands-on experience in robotics design, programming, CAD, fabrication, business operations, and community outreach while building a culture of collaboration and continuous learning.</p>
     <p data-reveal>Although we are new to FRC, we are driven by a passion to create meaningful impact in our school and community while inspiring the next generation of STEM leaders.</p>
     <nav class="pills" data-reveal aria-label="Events on this page">
-      <a href="#block-party">PNW Block Party</a><a href="#bordie">Bordie Through Time</a><a href="#girls-gen">Girls Gen</a>
+      <a href="#bordie">Bordie Through Time</a><a href="#girls-gen">Girls Gen</a><a href="#block-party">PNW Block Party</a>
     </nav>
   </div>
 </section>
 
-<section class="sec sec--mist event" id="block-party">
+<section class="sec sec--mist event" id="bordie">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Hosted by 2910 Jack in the Bot', title: 'PNW Block Party' })}
-    <div class="split">
-      <div>
-        <p class="lede" data-reveal>Our first ever competition.</p>
-        <p data-reveal>In this year’s off-season we participated in the PNW Block Party, hosted by 2910 Jack in the Bot. We went up against many competitive teams, including 2910, 9450 and 4089. We learned a lot of new things and came away understanding how competitions actually work.</p>
-        <p data-reveal>We brought Venturi, the first robot we ever built.</p>
-        <div data-reveal>${btn('Meet Venturi', 'robots.html#venturi', { kind: 'line' })}</div>
-      </div>
-      <figure class="frame" data-reveal="clip">
-        <img src="img/photos/team-blockparty.jpg" alt="Slipstream team photo on the field carpet with Venturi" loading="lazy">
-        <figcaption>Team photo after matches</figcaption>
-      </figure>
-    </div>
-    ${gallery([
-      ['bp-stands.jpg', 'Slipstream members in the stands holding a team banner'],
-      ['bp-pit-1.jpg', 'Team members working on the robot in the pit'],
-      ['bp-pit-2.jpg', 'Venturi being carried to the field'],
-      ['bp-pit-3.jpg', 'Mentor and students checking the robot in the pit'],
-      ['bp-stands-tall.jpg', 'View of the crowd from the stands'],
-    ])}
-  </div>
-</section>
-
-<section class="sec event" id="bordie">
-  <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Hosted by Robototes', title: 'Bordie Through Time' })}
+    ${sectionHead({ no: '01', label: 'Hosted by Robototes', title: 'Bordie Through Time' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip">
         <img src="img/photos/bordie-gravi.jpg" alt="Robot 9988 Gravi-Tee-Rex on its cart" loading="lazy">
@@ -71,15 +46,15 @@ ${pageHero({
       ['bordie-9988.jpg', 'Drive team carrying game pieces next to robot 9988'],
       ['bordie-field.jpg', 'The field and scoreboard seen from the queue'],
       ['bordie-stands.jpg', 'Team members seated in the stands'],
-      ['bordie-crew.jpg', 'Slipstream members together in the bleachers'],
+      ['bordie-crew.jpg', 'SlipStream members together in the bleachers'],
       ['bordie-pit.jpg', 'Pit area during the event'],
     ])}
   </div>
 </section>
 
-<section class="sec sec--mist event" id="girls-gen">
+<section class="sec event" id="girls-gen">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: 'Hosted by Bear Metal', title: 'Girls Gen' })}
+    ${sectionHead({ no: '02', label: 'Hosted by Bear Metal', title: 'Girls Gen' })}
     <div class="split">
       <div>
         <p class="lede" data-reveal>We had the fantastic opportunity to shadow and support Team 9450 during their competition.</p>
@@ -98,7 +73,32 @@ ${pageHero({
       ['gg-arena.jpg', 'The arena before matches'],
       ['gg-gym.jpg', 'Field and pits in the gym'],
       ['gg-score.jpg', 'The match scoreboard'],
-      ['gg-duo.jpg', 'Two Slipstream members in event shirts'],
+      ['gg-duo.jpg', 'Two SlipStream members in event shirts'],
+    ])}
+  </div>
+</section>
+
+<section class="sec sec--mist event" id="block-party">
+  <div class="wrap">
+    ${sectionHead({ no: '03', label: 'Hosted by 2910 Jack in the Bot', title: 'PNW Block Party' })}
+    <div class="split split--flip">
+      <figure class="frame" data-reveal="clip">
+        <img src="img/photos/team-blockparty.jpg" alt="SlipStream team photo on the field carpet with Venturi" loading="lazy">
+        <figcaption>Team photo after matches</figcaption>
+      </figure>
+      <div>
+        <p class="lede" data-reveal>Our first competition with our own robot.</p>
+        <p data-reveal>In this year’s off-season we participated in the PNW Block Party, hosted by 2910 Jack in the Bot. We went up against many competitive teams, including 2910, 9450 and 4089. We learned a lot of new things and came away understanding how competitions actually work.</p>
+        <p data-reveal>We brought Venturi, the first robot we ever built.</p>
+        <div data-reveal>${btn('Meet Venturi', 'robots.html#venturi', { kind: 'line' })}</div>
+      </div>
+    </div>
+    ${gallery([
+      ['bp-stands.jpg', 'SlipStream members in the stands holding a team banner'],
+      ['bp-pit-1.jpg', 'Team members working on the robot in the pit'],
+      ['bp-pit-2.jpg', 'Venturi being carried to the field'],
+      ['bp-pit-3.jpg', 'Mentor and students checking the robot in the pit'],
+      ['bp-stands-tall.jpg', 'View of the crowd from the stands'],
     ])}
   </div>
 </section>
@@ -115,6 +115,6 @@ ${pageHero({
 export default {
   title: 'Off-season events',
   description:
-    'Slipstream 11727 at PNW Block Party, Bordie Through Time and Girls Gen: our first off-season as a rookie FRC team.',
+    'SlipStream 11727 at Bordie Through Time, Girls Gen and PNW Block Party: our first off-season as a rookie FRC team.',
   body,
 };

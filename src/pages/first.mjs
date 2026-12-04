@@ -48,7 +48,7 @@ ${pageHero({
     </article>
   </div>
   <div class="wrap center" data-reveal>
-    <div class="row">${btn('Join Slipstream', 'join.html')}${btn('firstinspires.org', links.firstInspires, { kind: 'line', external: true })}</div>
+    <div class="row">${btn('Join SlipStream', 'join.html')}${btn('firstinspires.org', links.firstInspires, { kind: 'line', external: true })}</div>
   </div>
 </section>
 `;

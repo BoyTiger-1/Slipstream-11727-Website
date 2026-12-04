@@ -6,10 +6,9 @@ const rows = (list) =>
     .map(
       (e, i) => `<article class="irow${i % 2 ? ' irow--flip' : ''}" id="${e.id}">
       <div class="irow__img" data-reveal="clip">${
-        e.img ? `<img src="img/photos/${e.img}" alt="Slipstream at ${e.name}" loading="lazy">` : `<div class="ecard__blank" aria-hidden="true"><span>Photos coming soon</span></div>`
+        e.img ? `<img src="img/photos/${e.img}" alt="SlipStream at ${e.name}" loading="lazy">` : `<div class="ecard__blank" aria-hidden="true"><span>Photos coming soon</span></div>`
       }</div>
       <div class="irow__txt" data-reveal>
-        <span class="irow__no">${String(i + 1).padStart(2, '0')}</span>
         <p class="tag">${e.tag}</p>
         <h3>${e.name}</h3>
         <p>${e.body}</p>
@@ -85,6 +84,6 @@ ${pageHero({
 export default {
   title: 'Impact',
   description:
-    'Community and Northshore School District outreach by FRC Team 11727 Slipstream, plus the open scouting app we are building for other teams.',
+    'Community and Northshore School District outreach by FRC Team 11727 SlipStream, plus the open scouting app we are building for other teams.',
   body,
 };

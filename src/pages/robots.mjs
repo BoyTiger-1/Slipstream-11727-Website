@@ -107,6 +107,6 @@ ${pageHero({
 
 export default {
   title: 'Our robots',
-  description: 'Venturi and Swervie: the robots built by FRC Team 11727 Slipstream in their first off-season.',
+  description: 'Venturi and Swervie: the robots built by FRC Team 11727 SlipStream in their first off-season.',
   body,
 };

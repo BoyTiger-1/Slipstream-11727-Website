@@ -47,6 +47,6 @@ ${pageHero({
 
 export default {
   title: 'Team structure',
-  description: 'How FRC Team 11727 Slipstream is organised: hardware, design, programming, business, media and outreach.',
+  description: 'How FRC Team 11727 SlipStream is organised: hardware, design, programming, business, media and outreach.',
   body,
 };

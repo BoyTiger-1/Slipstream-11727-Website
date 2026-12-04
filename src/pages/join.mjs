@@ -21,7 +21,7 @@ ${pageHero({
       </div>
     </div>
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/out-jagcafe.jpg" alt="Slipstream students at a recruiting table with a team banner" loading="lazy">
+      <img src="img/photos/out-jagcafe.jpg" alt="SlipStream students at a recruiting table with a team banner" loading="lazy">
       <figcaption>Find us at school events</figcaption>
     </figure>
   </div>
@@ -41,7 +41,7 @@ ${pageHero({
 <section class="sec" id="meetings">
   <div class="wrap split split--flip">
     <figure class="frame" data-reveal="clip">
-      <img src="img/photos/out-meeting.jpg" alt="A full room of students at a Slipstream meeting" loading="lazy">
+      <img src="img/photos/out-meeting.jpg" alt="A full room of students at a SlipStream meeting" loading="lazy">
       <figcaption>A full room at North Creek</figcaption>
     </figure>
     <div>
@@ -51,7 +51,7 @@ ${pageHero({
         <div><dt>When</dt><dd>The current schedule is shared with members. Email us and we will send it over.</dd></div>
       </dl>
       <div class="row" data-reveal>
-        <a class="btn btn--line" href="mailto:${team.email}?subject=Slipstream%20meeting%20times" data-magnet><span>Ask for the schedule</span>${icon.mail}</a>
+        <a class="btn btn--line" href="mailto:${team.email}?subject=SlipStream%20meeting%20times" data-magnet><span>Ask for the schedule</span>${icon.mail}</a>
       </div>
     </div>
   </div>
@@ -61,12 +61,12 @@ ${pageHero({
   <div class="band__checker" aria-hidden="true"></div>
   <div class="wrap split">
     <div>
-      <p class="kicker kicker--light"><b>04</b><span>/</span>Mentors</p>
+      <p class="kicker kicker--light">Mentors</p>
       <h2 class="band__q" data-split>Be the car in front.</h2>
       <p class="lede" data-reveal>Help teach and inspire our students, regardless of your background or experience.</p>
       <p data-reveal>Engineers, machinists, programmers, designers, accountants, marketers, parents. If you know how to do something and are willing to show a high schooler, a rookie team will put that to use straight away.</p>
       <div class="row" data-reveal>
-        <a class="btn btn--light" href="mailto:${team.email}?subject=Mentoring%20Slipstream%2011727" data-magnet><span>Email us about mentoring</span>${icon.mail}</a>
+        <a class="btn btn--light" href="mailto:${team.email}?subject=Mentoring%20SlipStream%2011727" data-magnet><span>Email us about mentoring</span>${icon.mail}</a>
       </div>
     </div>
     <figure class="frame frame--light" data-reveal="clip">
@@ -80,6 +80,6 @@ ${pageHero({
 export default {
   title: 'Join us',
   description:
-    'Join FRC Team 11727 Slipstream at North Creek High School as a student or mentor. No robotics experience required.',
+    'Join FRC Team 11727 SlipStream at North Creek High School as a student or mentor. No robotics experience required.',
   body,
 };

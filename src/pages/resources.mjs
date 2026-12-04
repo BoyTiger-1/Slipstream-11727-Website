@@ -60,6 +60,6 @@ ${pageHero({
 export default {
   title: 'Resources',
   description:
-    'Documentation and common links from FRC Team 11727 Slipstream: brand guidelines, technical binder, handbook, GitHub and more.',
+    'Documentation and common links from FRC Team 11727 SlipStream: brand guidelines, technical binder, handbook, GitHub and more.',
   body,
 };

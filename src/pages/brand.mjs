@@ -12,14 +12,14 @@ ${pageHero({
   sector: 'Brand guidelines',
   crumbs: ['<a href="resources.html">Resources</a>'],
   title: 'Brand guidelines',
-  lead: 'How Slipstream looks, and how to keep it looking that way. Manual last updated 07/28/2026.',
+  lead: 'How SlipStream looks, and how to keep it looking that way. Manual last updated 11/30/2026.',
 })}
 
 <section class="sec" id="logo">
   <div class="wrap">
     ${sectionHead({ no: '01', label: 'Logo', title: 'Every part means something.' })}
     <div class="split">
-      <div class="logo-stage" data-reveal="clip"><img src="img/brand/logo-color-dark.png" alt="Slipstream primary logo" loading="lazy"></div>
+      <div class="logo-stage" data-reveal="clip"><img src="img/brand/logo-color-dark.png" alt="SlipStream primary logo" loading="lazy"></div>
       <dl class="rationale" data-reveal>
         <div><dt>Twin S</dt><dd>The double edge of robotics: mechanical engineering and software. One follows the other for uplift, which is the slipstream itself.</dd></div>
         <div><dt>Gears</dt><dd>The circular joints stand for gears, bearings and pivot points. Minimal, functional, efficient.</dd></div>
@@ -60,9 +60,9 @@ ${pageHero({
         <ul>
           <li>Use the full-colour logo on white or on brand purple.</li>
           <li>Use the one-colour white logo on purple or orange, and the black logo on orange.</li>
-          <li>Keep the Slipstream icon together with the team name, always.</li>
+          <li>Keep the SlipStream icon together with the team name, always.</li>
           <li>Place the team name and number <b>under</b> the icon.</li>
-          <li>Write the name as <b>Slipstream</b>. Only the first letter is capital.</li>
+          <li>Write the name as <b>SlipStream</b>. Both “S”s are capital. Use lowercase <b>slipstream</b> only for the physics idea or the verb.</li>
         </ul>
       </article>
       <article class="rule rule--dont" data-reveal style="--d:.08s">
@@ -71,7 +71,7 @@ ${pageHero({
           <li>Don’t use the icon on its own without the team name.</li>
           <li>Don’t place the name and number side-by-side with the icon.</li>
           <li>Don’t place the team name and number under the <i>FIRST</i> icon.</li>
-          <li>Don’t write <s>SlipSTREAM</s>, <s>SlipStream</s> or <s>SLIPStream</s>.</li>
+          <li>Don’t write <s>SlipSTREAM</s>, <s>Slipstream</s> or <s>SLIPStream</s>.</li>
         </ul>
       </article>
     </div>
@@ -95,10 +95,10 @@ ${pageHero({
   <div class="wrap">
     ${sectionHead({ no: '04', label: 'Typography', title: 'Orbitron and Nunito.' })}
     <div class="types">
-      <div class="type" data-reveal><small>Title · Orbitron</small><p class="type__orb">Slipstream</p></div>
-      <div class="type" data-reveal style="--d:.06s"><small>Title bold · Orbitron Bold</small><p class="type__orb type__orb--b">Slipstream</p></div>
-      <div class="type" data-reveal style="--d:.12s"><small>Text · Nunito Light</small><p class="type__nun">We are FRC team 11727, Slipstream, founded in 2026 at North Creek High School in Bothell, Washington.</p></div>
-      <div class="type" data-reveal style="--d:.18s"><small>Text · Nunito Light Italic</small><p class="type__nun type__nun--i">We are FRC team 11727, Slipstream, founded in 2026 at North Creek High School in Bothell, Washington.</p></div>
+      <div class="type" data-reveal><small>Title · Orbitron</small><p class="type__orb">SlipStream</p></div>
+      <div class="type" data-reveal style="--d:.06s"><small>Title bold · Orbitron Bold</small><p class="type__orb type__orb--b">SlipStream</p></div>
+      <div class="type" data-reveal style="--d:.12s"><small>Text · Nunito Light</small><p class="type__nun">We are FRC team 11727, SlipStream, founded in 2026 at North Creek High School in Bothell, Washington.</p></div>
+      <div class="type" data-reveal style="--d:.18s"><small>Text · Nunito Light Italic</small><p class="type__nun type__nun--i">We are FRC team 11727, SlipStream, founded in 2026 at North Creek High School in Bothell, Washington.</p></div>
     </div>
   </div>
 </section>
@@ -110,14 +110,14 @@ ${pageHero({
       <p class="lede" data-reveal>Use a logo <b>without the team number</b>, on a <b>purple background</b>, as the official avatar on every platform.</p>
       <p data-reveal>A number-free logo stays clean, scalable and readable at small sizes. Five-digit team numbers become illegible in circular or square avatars.</p>
       <ul class="checks" data-reveal>
-        <li class="is-done"><b>Display name</b> FRC Slipstream - 11727</li>
+        <li class="is-done"><b>Display name</b> FRC SlipStream - 11727</li>
         <li class="is-done"><b>Bio</b> Full team number within the first line</li>
         <li class="is-done"><b>Post graphics</b> Team number in a prominent, readable location</li>
       </ul>
     </div>
     <div class="avatar-stage" data-reveal="clip">
-      <div class="avatar"><img src="img/brand/logo-color-light.png" alt="Slipstream social avatar" loading="lazy"></div>
-      <p><b>FRC Slipstream - 11727</b><span>@nchs_frc_11727</span></p>
+      <div class="avatar"><img src="img/brand/logo-color-light.png" alt="SlipStream social avatar" loading="lazy"></div>
+      <p><b>FRC SlipStream - 11727</b><span>@nchs_frc_11727</span></p>
     </div>
   </div>
 </section>
@@ -125,8 +125,8 @@ ${pageHero({
 <section class="sec sec--mist" id="favicon">
   <div class="wrap split split--flip">
     <div class="fav-stage" data-reveal="clip">
-      <img src="img/brand/favicon-512.png" alt="Slipstream favicon, a single orange S" loading="lazy">
-      <div class="fav-tab"><img src="img/brand/favicon-48.png" alt=""><span>Slipstream</span><i>×</i></div>
+      <img src="img/brand/favicon-512.png" alt="SlipStream favicon, a single orange S" loading="lazy">
+      <div class="fav-tab"><img src="img/brand/favicon-48.png" alt=""><span>SlipStream</span><i>×</i></div>
     </div>
     <div>
       ${sectionHead({ no: '06', label: 'Favicon', title: 'One S, for small places.' })}
@@ -140,6 +140,6 @@ ${pageHero({
 export default {
   title: 'Brand guidelines',
   description:
-    'Slipstream 11727 brand guidelines: logo rationale, colours, typography, logo dos and don’ts, social media rules and downloads.',
+    'SlipStream 11727 brand guidelines: logo rationale, colours, typography, logo dos and don’ts, social media rules and downloads.',
   body,
 };

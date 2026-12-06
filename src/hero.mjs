@@ -1,8 +1,16 @@
-// Hero test, version A: the design-doc sketch. Big slanted team photo with the
-// robot front and centre, the original wind-tunnel animation, headline
-// underneath, season band.
-import { rest } from './index.mjs';
-import { head, lead, ctas, band, switcher } from '../hero-test.mjs';
+// The home page hero: pale lavender, a slanted photo carousel (changes every 5 seconds), the
+// wind-tunnel animation, the headline with "together" in a box, and the orange season band.
+import { btn } from './layout.mjs';
+
+export const lead = `We are FRC Team 11727, SlipStream. A rookie team founded in 2026 at North Creek High School, learning from the drafts of those ahead of us so we can clear the path for whoever comes next.`;
+
+export const ctas = (dark = false) =>
+  `<div class="hv__cta">${btn('Join the team', 'join.html', { kind: dark ? 'light' : 'solid' })}${btn('Sponsor us', 'sponsor-us.html', { kind: dark ? 'ghost' : 'line' })}</div>`;
+
+// the orange season band along the bottom of the hero
+const bandItems = ['Season 2027', 'FRC Team 11727', 'North Creek High School', 'Bothell, WA'];
+const bandRun = bandItems.map((t) => `<span>${t}</span><i></i>`).join('');
+export const band = `<div class="hv-band" aria-hidden="true"><div class="hv-band__run">${bandRun}${bandRun}${bandRun}${bandRun}</div></div>`;
 
 // Hero carousel: crossfades every 5 seconds. `pos` frames each photo in the very wide slanted box.
 const slides = [
@@ -51,7 +59,7 @@ const carousel = `<figure class="hA__photo" data-carousel>
         })();
       </script>`;
 
-const hero = `
+export const heroHTML = `
 <section class="hv hA">
   <canvas class="hv__flow" data-flow="light" data-auto="0.5,0.8" data-interactive aria-hidden="true"></canvas>
   <div class="hA__wrap">
@@ -68,15 +76,5 @@ const hero = `
   </div>
   ${band}
 </section>
-${switcher('a')}
 `;
 
-export default {
-  home: true,
-  title: 'Home (hero test A)',
-  description: 'Hero test A for the SlipStream 11727 home page.',
-  head,
-  bodyClass: 'hero-test hero-test--a',
-  lightFooter: true,
-  body: hero + rest,
-};

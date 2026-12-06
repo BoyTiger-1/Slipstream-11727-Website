@@ -35,14 +35,14 @@ ${pageHero({
 
 <section class="sec sec--mist" id="community">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Community events', title: 'Out in Bothell.' })}
+    ${sectionHead({ no: '01', label: 'Community events', title: 'Out in Bothell' })}
     <div class="irows">${rows(communityEvents)}</div>
   </div>
 </section>
 
 <section class="sec" id="nsd">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Northshore School District events', title: 'At home in Northshore.' })}
+    ${sectionHead({ no: '02', label: 'Northshore School District events', title: 'At home in Northshore' })}
     <div class="irows">${rows(districtEvents)}</div>
   </div>
 </section>
@@ -50,7 +50,7 @@ ${pageHero({
 <section class="sec sec--mist" id="scouting">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '03', label: 'For other teams · In progress', title: 'A scouting app that watches the match for you.' })}
+      ${sectionHead({ no: '03', label: 'For other teams · In progress', title: 'A scouting app that watches the match for you' })}
       <p class="lede" data-reveal>Because we participated in three off-season competitions, we started to understand how everything worked. One problem a few people on our team ran into was scouting.</p>
       <p data-reveal>Manual scouting is hard. It is difficult to track each robot, and if someone misses a match, they have already missed every detail needed to scout it.</p>
       <p data-reveal>That is why we are designing our own scouting app, where scouts can record the match or upload video of it, and the app then scouts it for them automatically. You can still scout even if you missed the match.</p>

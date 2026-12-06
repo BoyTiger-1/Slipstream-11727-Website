@@ -49,7 +49,7 @@ ${pageHero({
       <figcaption>Build night in the workshop</figcaption>
     </figure>
     <div>
-      ${sectionHead({ no: '03', label: 'What a slipstream is', title: 'The physics we named ourselves after.' })}
+      ${sectionHead({ no: '03', label: 'What a slipstream is', title: 'The physics we named ourselves after' })}
       <p class="lede" data-reveal>When one car follows closely behind another, the lead car pushes the air aside and the car behind meets less resistance. Both go faster than either would alone.</p>
       <p data-reveal>That is how we think about a rookie year. Veteran teams have already cut through the air in front of us, and they have been generous about letting us tuck in behind them. SlipStream is positioned not just as speed or a race, but as collective acceleration.</p>
       <ul class="keys" data-reveal>
@@ -63,7 +63,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="values">
   <div class="wrap">
-    ${sectionHead({ no: '04', label: 'Core values', title: 'More than a physics concept.' })}
+    ${sectionHead({ no: '04', label: 'Core values', title: 'More than a physics concept' })}
     <p class="lede narrow" data-reveal>SlipStream is our way of thinking and working together as a team.</p>
     <h3 class="subhead" data-reveal><span class="dot dot--teal"></span>STEM values</h3>
     <ul class="vgrid vgrid--4">${vals(stemValues, 'teal')}</ul>
@@ -74,7 +74,7 @@ ${pageHero({
 
 <section class="sec">
   <div class="wrap">
-    ${sectionHead({ no: '05', label: 'Keep going', title: 'See the rest of the lap.' })}
+    ${sectionHead({ no: '05', label: 'Keep going', title: 'See the rest of the lap' })}
     <div class="jump">
       ${[
         ['Off-season events', 'Three events in our first fall.', 'events.html'],

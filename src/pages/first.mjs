@@ -12,7 +12,7 @@ ${pageHero({
 <section class="sec">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '01', label: 'The organization', title: 'More than robots.' })}
+      ${sectionHead({ no: '01', label: 'The organization', title: 'More than robots' })}
       <p class="lede" data-reveal><i>FIRST</i>® is a global nonprofit organization that inspires young people to become leaders and innovators through hands-on STEM programs.</p>
       <p data-reveal>By combining the excitement of competitive robotics with engineering, programming, teamwork, and community outreach, <i>FIRST</i> empowers students to develop technical skills, creativity, confidence, and leadership while preparing them for future careers in science, technology, engineering, and mathematics.</p>
       <p data-reveal>Guided by the core values of Gracious Professionalism® and Coopertition®, <i>FIRST</i> fosters a culture of innovation, respect, and collaboration that extends far beyond the competition field.</p>
@@ -23,7 +23,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="frc">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'FIRST Robotics Competition', title: 'The ultimate sport for the mind.' })}
+    ${sectionHead({ no: '02', label: 'FIRST Robotics Competition', title: 'The ultimate sport for the mind' })}
     <p class="lede narrow" data-reveal>Far more than just a robot-building contest, the <i>FIRST</i> Robotics Competition challenges teams to operate like real-world tech start-ups under tight deadlines and limited resources.</p>
     <ol class="steps">
       <li data-reveal><span>01</span><h3>Kickoff</h3><p>Every January, a brand-new game challenge is revealed, kicking off an intense season.</p></li>

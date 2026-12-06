@@ -33,7 +33,7 @@ export const rest = `
 <section class="who" id="who">
   <div class="who__bg" aria-hidden="true"><img src="img/photos/team-wide.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Who we are', title: 'A rookie team in <em>someone else’s draft.</em> For now.' })}
+    ${sectionHead({ title: 'A rookie team in <em>someone else’s draft.</em> For now' })}
     <p class="who__scrub" data-scrub>Our team brings the concept of slipstreams to life, proving that we move faster when we move together. With mentorship, teamwork, learning, and building, we create momentum that extends beyond robotics into our local community, empowering others in STEM to become inventors, engineers, and leaders.</p>
     <ul class="stats">
       ${stats
@@ -56,14 +56,13 @@ export const rest = `
 <section class="vision">
   <div class="vision__checker" aria-hidden="true"></div>
   <div class="wrap vision__in">
-    <p class="kicker kicker--light"><b>Our vision</b></p>
     <blockquote class="vision__q" data-split>Build a lasting foundation for engineering and leadership <em>from the ground up,</em> proving that a dedicated team can accelerate from a blank workshop to a competitive force.</blockquote>
   </div>
 </section>
 
 <section class="values" id="values">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Core values', title: 'More than a physics concept.' })}
+    ${sectionHead({ title: 'More than a physics concept' })}
     <p class="values__lead" data-reveal>SlipStream is our way of thinking and working together as a team.</p>
     <div class="values__grid">
       <div class="values__col" data-reveal>
@@ -81,7 +80,7 @@ export const rest = `
 <section class="track" id="progress" data-track>
   <div class="track__pin">
     <div class="track__head wrap">
-      ${sectionHead({ no: '03', label: 'Our progress', title: 'From blank workshop to the starting grid.', light: true })}
+      ${sectionHead({ title: 'From blank workshop to the starting grid', light: true })}
       <p class="track__hint">Scroll to drive ${icon.arrow}</p>
     </div>
     <div class="track__view">
@@ -101,12 +100,17 @@ export const rest = `
           .join('')}
       </ol>
     </div>
+    <div class="track__word" aria-hidden="true"></div>
   </div>
 </section>
 
 <section class="doors" id="involved">
+  <div class="doors__checker" aria-hidden="true"></div>
   <div class="wrap">
-    ${sectionHead({ no: '04', label: 'Get in the draft', title: 'Pick your lane.' })}
+    <div class="doors__head">
+      ${sectionHead({ title: 'Get in the <em>draft</em>' })}
+      <p class="doors__lead" data-reveal>Four ways onto the grid. Pick yours and we will make room.</p>
+    </div>
   </div>
   <div class="doors__grid">
     ${[
@@ -131,7 +135,7 @@ export const rest = `
 
 <section class="thanks">
   <div class="wrap">
-    ${sectionHead({ no: '05', label: 'Thank you to our sponsors', title: 'The grid behind us.' })}
+    ${sectionHead({ label: 'Thank you to our sponsors', title: 'The grid behind us' })}
   </div>
   <div class="marquee marquee--logos" data-reveal>
     <div class="marquee__run">${allSponsors.map(sponsorChip).join('')}${allSponsors.map(sponsorChip).join('')}</div>
@@ -142,7 +146,6 @@ export const rest = `
 <section class="pitch" id="sponsor">
   <div class="pitch__img" aria-hidden="true"><img src="img/photos/shop-1.jpg" alt="" loading="lazy" data-parallax="0.1"></div>
   <div class="pitch__panel">
-    <p class="kicker kicker--light">Sponsor us</p>
     <h2 class="pitch__title" data-split>Become a sponsor today.</h2>
     <p data-reveal>We started this year with a blank workshop. Every motor, every sheet of polycarbonate and every entry fee since then has come from someone who decided a brand new team was worth backing.</p>
     <p data-reveal>Running a robotics team is expensive. Your sponsorship helps us build competitive robots, purchase tools and materials, and fund travel to competitions, so that cost is never the reason a student at North Creek misses out on engineering.</p>

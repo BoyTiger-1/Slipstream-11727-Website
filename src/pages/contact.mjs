@@ -11,7 +11,7 @@ ${pageHero({
 <section class="sec">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '01', label: 'Reach the team', title: 'One inbox, real students.' })}
+      ${sectionHead({ no: '01', label: 'Reach the team', title: 'One inbox, real students' })}
       <ul class="contacts" data-reveal>
         <li><a href="mailto:${team.email}">${icon.mail}<span><b>Email</b>${team.email}</span>${icon.arrow}</a></li>
         <li><a ${ext(links.instagram)}>${icon.instagram}<span><b>Instagram</b>@nchs_frc_11727</span>${icon.out}</a></li>

@@ -129,20 +129,35 @@
     trackOn = want;
     if (!want) { track.style.height = ''; rail.style.transform = ''; return; }
     trackDist = Math.max(0, rail.scrollWidth - innerWidth);
+    track.classList.remove('is-done'); track.querySelector('.track__pin').style.height = ''; // driveTrack re-applies it if we are already past the rail
     track.style.height = innerHeight + trackDist + 'px';
   }
   function driveTrack() {
     if (!track) return;
     let p;
     if (trackOn) {
-      p = clamp(-track.getBoundingClientRect().top / (trackDist || 1));
+      const raw = -track.getBoundingClientRect().top / (trackDist || 1);
+      p = clamp(raw);
       rail.style.transform = `translate3d(${-p * trackDist}px,0,0)`;
+      // Once the rail has run out, drop the full-screen frame: the pin shrinks to its content and the
+      // track shrinks by the same amount, so the cards stay put and the next section closes the gap.
+      const done = raw >= 1;
+      if (done !== track.classList.contains('is-done')) {
+        track.classList.toggle('is-done', done);
+        // pin height animates (CSS transition) between full screen and just the title + cards
+        const pin = track.querySelector('.track__pin'), cs = getComputedStyle(pin);
+        const fit = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + track.querySelector('.track__head').offsetHeight + rail.parentElement.offsetHeight;
+        pin.style.height = done ? fit + 'px' : '';
+        track.style.height = (done ? fit : innerHeight) + trackDist + 'px';
+      }
     } else {
       const view = rail.parentElement;
       p = clamp(view.scrollLeft / Math.max(1, rail.scrollWidth - view.clientWidth));
     }
-    // the car runs the rail a little ahead of the viewport's left edge
-    const carX = p * (rail.scrollWidth - innerWidth) + innerWidth * (0.12 + 0.76 * p);
+    // the car starts just behind stop 01 and finishes on the last stop
+    const node = (s) => s.offsetLeft + 28;
+    const first = node(stops[0]) - 48, last = node(stops[stops.length - 1]);
+    const carX = first + p * (last - first);
     rail.style.setProperty('--p', clamp(carX / rail.scrollWidth).toFixed(4));
     stops.forEach((s) => s.classList.toggle('is-passed', s.offsetLeft + 28 <= carX));
   }

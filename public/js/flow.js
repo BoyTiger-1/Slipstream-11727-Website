@@ -25,6 +25,7 @@
     const bike = !canvas.hasAttribute('data-no-bike');
     const interactive = canvas.hasAttribute('data-interactive') && matchMedia('(hover: hover)').matches;
     const host = canvas.parentElement;
+    const clearSel = canvas.dataset.clear || '';
     // optional data-auto="x,y": where the cars idle, as fractions of the canvas (default below)
     const autoAt = (canvas.dataset.auto || '').split(',').map(Number).filter((n) => !isNaN(n));
     let w = 0, h = 0, dpr = 1, rows = [], running = false, raf = 0, t0 = 0, speed = 1, boost = 0, travel = 0;
@@ -104,6 +105,22 @@
         ctx.stroke();
       }
       ctx.setLineDash([]);
+      // optional data-clear="selector": wipe the lines behind that text so it stays readable
+      if (clearSel) {
+        const cr = canvas.getBoundingClientRect();
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.fillStyle = 'rgba(0,0,0,0.92)';
+        // one gap per line of text (not per block), so the wind still flows between the lines
+        host.querySelectorAll(clearSel).forEach((el) => {
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          for (const r of range.getClientRects()) {
+            if (!r.width || !r.height) continue;
+            ctx.fillRect(r.left - cr.left - 4, r.top - cr.top - 1, r.width + 8, r.height + 2);
+          }
+        });
+        ctx.globalCompositeOperation = 'source-over';
+      }
       if (bike) cars();
       if (running) raf = requestAnimationFrame(draw);
     }

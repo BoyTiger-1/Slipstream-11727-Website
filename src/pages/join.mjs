@@ -11,7 +11,7 @@ ${pageHero({
 <section class="sec" id="students">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '01', label: 'Students', title: 'No robotics experience required.' })}
+      ${sectionHead({ no: '01', label: 'Students', title: 'No robotics experience required' })}
       <p class="lede" data-reveal>If you go to ${team.school} and want to build something real, you are who we are looking for.</p>
       <p data-reveal>You will learn teamwork, design, CAD, machining, programming, business and more, from mentors and from each other. We recruit for six subteams:</p>
       <ul class="chips" data-reveal>${subteams.map((s) => `<li>${s.name}</li>`).join('')}</ul>
@@ -29,7 +29,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="how">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'How joining works', title: 'Three steps to the grid.' })}
+    ${sectionHead({ no: '02', label: 'How joining works', title: 'Three steps to the grid' })}
     <ol class="steps steps--3">
       <li data-reveal><span>01</span><h3>Interest form</h3><p>Tell us who you are and which subteams sound good. It takes a few minutes.</p></li>
       <li data-reveal style="--d:.07s"><span>02</span><h3>Tryouts</h3><p>A short tryout assignment so we can see how you think. It is about effort, not experience.</p></li>
@@ -45,7 +45,7 @@ ${pageHero({
       <figcaption>A full room at North Creek</figcaption>
     </figure>
     <div>
-      ${sectionHead({ no: '03', label: 'Meeting times', title: 'When and where.' })}
+      ${sectionHead({ no: '03', label: 'Meeting times', title: 'When and where' })}
       <dl class="spec" data-reveal>
         <div><dt>Where</dt><dd>${team.school}<br>${team.street}, ${team.city}</dd></div>
         <div><dt>When</dt><dd>The current schedule is shared with members. Email us and we will send it over.</dd></div>

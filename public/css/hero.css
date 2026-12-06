@@ -7,6 +7,7 @@
 .hv__lead { line-height: 1.7; font-size: clamp(0.9rem, 0.84rem + 0.25vw, 1.04rem); max-width: 62ch; }
 .hv__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 /* "Sponsor us" on the hero: white with a purple outline, fills orange on hover like "Join the team" */
+.hA .btn--solid { --bg: var(--orange); --hover: var(--purple); }
 .hA .btn--line { --hover: var(--orange); }
 .hA .btn--line::after { background: #fff; }
 @keyframes hv-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
@@ -37,16 +38,17 @@
   padding: clamp(50px, 6.5vh, 76px) 0 clamp(26px, 3.6vh, 44px);
 }
 .hA__title { position: relative; z-index: 4; font: 900 clamp(1.9rem, min(3.5vw, 6vh), 3.8rem)/1.02 var(--display); text-transform: uppercase; letter-spacing: -0.01em; animation: hv-up 0.9s var(--ease) calc(var(--delay) + 0.45s) both; }
-.hA__title span { display: block; white-space: nowrap; font-size: clamp(1.1rem, 1.9vw, 2.3rem); line-height: 1.1; }
+.hA__title span { display: block; margin-left: 0.6em; transform: skewX(-12deg); transform-origin: left bottom; white-space: nowrap; font-size: clamp(1.1rem, 1.9vw, 2.3rem); line-height: 1.1; }
 .hA__title em {
-  display: inline-block; font-style: normal; margin-top: 0.12em; padding: 0.06em 0.3em 0.1em 0.24em;
-  background: var(--purple); color: #fff; transform: skewX(-9deg); transform-origin: left bottom;
+  display: inline-block; font-style: normal; margin-top: 0.12em; padding: 0.06em 0.6em 0.1em 0.6em;
+  background: var(--teal); color: #fff; clip-path: polygon(0.21em 0, 100% 0, calc(100% - 0.21em) 100%, 0 100%);
 }
+.hA__title em img { display: block; transform: skewX(-12deg); height: 0.62em; width: auto; margin: 0.12em 0 0.08em; }
 .hA__copy { position: relative; z-index: 4; padding: 10px 0 4px 18px; animation: hv-up 0.9s var(--ease) calc(var(--delay) + 0.6s) both; }
 .hv-band { position: relative; z-index: 4; background: var(--orange); color: #fff; overflow: hidden; white-space: nowrap; }
-.hv-band__run { display: inline-flex; align-items: center; padding: 15px 0; animation: marquee 48s linear infinite; }
+.hv-band__run { display: inline-flex; align-items: center; padding: 9px 0; animation: marquee 48s linear infinite; }
 .hv-band span { font: 700 0.76rem/1 var(--display); letter-spacing: 0.22em; text-transform: uppercase; padding-inline: 26px; }
-.hv-band i { width: 24px; height: 14px; color: var(--purple-night); background: var(--checker) 0 0 / 7px 7px; }
+.hv-band i { width: 42px; height: 28px; background: url(../img/brand/flags.svg) center / contain no-repeat; }
 
 /* the home page header is solid white from the top instead of see-through over the hero */
 .hero-home .header, .hero-home .header.is-top { background: #fff; border-color: var(--line); backdrop-filter: none; }

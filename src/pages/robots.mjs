@@ -13,7 +13,7 @@ ${pageHero({
 
 <section class="sec" id="on-season">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'On-season robots', title: 'Coming soon.' })}
+    ${sectionHead({ no: '01', label: 'On-season robots', title: 'Coming soon' })}
     <div class="soon" data-reveal>
       <div class="soon__checker" aria-hidden="true"></div>
       <p><b>2027</b> Our first official season robot starts at kickoff in January. This is where it will live.</p>

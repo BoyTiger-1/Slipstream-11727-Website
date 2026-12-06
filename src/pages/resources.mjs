@@ -38,11 +38,11 @@ ${pageHero({
 <section class="sec">
   <div class="wrap rcols">
     <div>
-      ${sectionHead({ no: '01', label: 'Documentation', title: 'What we have written down.' })}
+      ${sectionHead({ no: '01', label: 'Documentation', title: 'What we have written down' })}
       <ul class="rlist" data-reveal>${docs.map(row).join('')}</ul>
     </div>
     <div>
-      ${sectionHead({ no: '02', label: 'Common links', title: 'The ones we use every week.' })}
+      ${sectionHead({ no: '02', label: 'Common links', title: 'The ones we use every week' })}
       <ul class="rlist" data-reveal>${common.map(row).join('')}</ul>
     </div>
   </div>

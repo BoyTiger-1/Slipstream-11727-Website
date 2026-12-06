@@ -12,7 +12,7 @@ ${pageHero({
 <section class="sec" id="why">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '01', label: 'Why sponsor us', title: 'We started with a blank workshop.' })}
+      ${sectionHead({ no: '01', label: 'Why sponsor us', title: 'We started with a blank workshop' })}
       <p class="lede" data-reveal>Running a successful robotics team is an expensive endeavor, but the impact it creates is worth the investment.</p>
       <p data-reveal>Your sponsorship will help us build competitive robots, purchase tools and materials, and fund travel to competitions, providing hands-on STEM opportunities for students who are passionate about engineering, innovation, and teamwork.</p>
       <ul class="costs" data-reveal>
@@ -30,7 +30,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="tiers">
   <div class="wrap">
-    ${sectionHead({ no: '02', label: 'Become a sponsor', title: 'Six places on the grid.' })}
+    ${sectionHead({ no: '02', label: 'Become a sponsor', title: 'Six places on the grid' })}
     <ul class="ladder">
       ${tiers
         .map(
@@ -53,7 +53,7 @@ ${pageHero({
 
 <section class="sec" id="packet">
   <div class="wrap">
-    ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Everything in one PDF.' })}
+    ${sectionHead({ no: '03', label: 'Sponsorship packet', title: 'Everything in one PDF' })}
     <div class="embed" data-reveal>
       <iframe src="${links.sponsorPacketEmbed}" title="SlipStream sponsorship packet" loading="lazy" allow="autoplay"></iframe>
     </div>
@@ -62,7 +62,7 @@ ${pageHero({
 
 <section class="sec sec--mist" id="other">
   <div class="wrap">
-    ${sectionHead({ no: '04', label: 'Other ways to give', title: 'Not a company? Still counts.' })}
+    ${sectionHead({ no: '04', label: 'Other ways to give', title: 'Not a company? Still counts' })}
     <div class="ways">
       <article class="way" data-reveal>
         <p class="tag tag--orange">Individual</p>
@@ -99,7 +99,7 @@ ${pageHero({
 
 <section class="sec" id="store">
   <div class="wrap">
-    ${sectionHead({ no: '05', label: 'Team store', title: 'Merch is on the way.' })}
+    ${sectionHead({ no: '05', label: 'Team store', title: 'Merch is on the way' })}
     <div class="soon" data-reveal>
       <div class="soon__checker" aria-hidden="true"></div>
       <p><b>Soon</b> SlipStream shirts and stickers. Follow our Instagram to hear when the store opens.</p>

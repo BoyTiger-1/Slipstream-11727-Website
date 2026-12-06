@@ -27,7 +27,7 @@ ${pageHero({
 
 <section class="grid-sec">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'The starting grid', title: 'Who is on the grid.' })}
+    ${sectionHead({ no: '01', label: 'The starting grid', title: 'Who is on the grid' })}
     <ol class="tiers">
       ${tiers
         .map(

@@ -8,7 +8,7 @@ export const ctas = (dark = false) =>
   `<div class="hv__cta">${btn('Join the team', 'join.html', { kind: dark ? 'light' : 'solid' })}${btn('Sponsor us', 'sponsor-us.html', { kind: dark ? 'ghost' : 'line' })}</div>`;
 
 // the orange season band along the bottom of the hero
-const bandItems = ['Season 2027', 'FRC Team 11727', 'North Creek High School', 'Bothell, WA'];
+const bandItems = ['2027 Season', 'FRC Team 11727', 'North Creek High School', 'Bothell, WA'];
 const bandRun = bandItems.map((t) => `<span>${t}</span><i></i>`).join('');
 export const band = `<div class="hv-band" aria-hidden="true"><div class="hv-band__run">${bandRun}${bandRun}${bandRun}${bandRun}</div></div>`;
 
@@ -61,13 +61,13 @@ const carousel = `<figure class="hA__photo" data-carousel>
 
 export const heroHTML = `
 <section class="hv hA">
-  <canvas class="hv__flow" data-flow="light" data-auto="0.5,0.8" data-interactive aria-hidden="true"></canvas>
+  <canvas class="hv__flow" data-flow="light" data-auto="0.5,0.8" data-interactive data-clear=".hA__title span, .hA__title em, .hA__copy p" aria-hidden="true"></canvas>
   <div class="hA__wrap">
     <div class="hA__stage">
       ${carousel}
     </div>
     <div class="hA__foot">
-      <h1 class="hA__title"><span>We move faster because we move</span> <em>together</em></h1>
+      <h1 class="hA__title"><span>Ride with us, ride the</span> <em><img src="img/brand/wordmark-white.png" width="1000" height="72" alt="slipstream"></em></h1>
       <div class="hA__copy">
         <p class="hv__lead">${lead}</p>
         ${ctas(false)}

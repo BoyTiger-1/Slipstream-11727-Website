@@ -11,7 +11,7 @@ ${pageHero({
 
 <section class="sec">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Subteams', title: 'Six lanes, one direction.' })}
+    ${sectionHead({ no: '01', label: 'Subteams', title: 'Six lanes, one direction' })}
     <p class="lede narrow" data-reveal>Every voice matters in design, strategy, and decision-making. Students pick a home subteam and are encouraged to learn from the others.</p>
     <ul class="lanes">
       ${subteams
@@ -31,7 +31,7 @@ ${pageHero({
 <section class="sec sec--mist">
   <div class="wrap split">
     <div>
-      ${sectionHead({ no: '02', label: 'How we work', title: 'Lift as climbing.' })}
+      ${sectionHead({ no: '02', label: 'How we work', title: 'Lift as climbing' })}
       <p class="lede" data-reveal>True growth happens together, with collaborating and learning from each other.</p>
       <p data-reveal>We build mentorship, active coaching, accountability, and support to accelerate as a team. Mentors guide; students do the work, make the calls and own the results.</p>
       <p data-reveal>We celebrate results together, but we also value the mistakes that taught us how to improve and iterate.</p>

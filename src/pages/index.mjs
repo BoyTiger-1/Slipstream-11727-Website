@@ -1,10 +1,6 @@
 import { team, links, allSponsors, stemValues, teamValues, progress, communityEvents } from '../data.mjs';
 import { btn, ext, icon, sectionHead, esc } from '../layout.mjs';
-
-const marquee = (items, cls = '') => {
-  const run = items.map((t) => `<span>${t}</span><i aria-hidden="true"></i>`).join('');
-  return `<div class="marquee ${cls}" aria-hidden="true"><div class="marquee__run">${run}${run}</div></div>`;
-};
+import { heroHTML } from '../hero.mjs';
 
 const stats = [
   { n: 3, label: 'Off-season events', note: 'Bordie Through Time, Girls Gen and PNW Block Party', href: 'events.html' },
@@ -32,39 +28,6 @@ const sponsorChip = (s) =>
   s.logo
     ? `<span class="logo-chip"><img src="img/sponsors/${s.logo}" alt="${esc(s.name)}" loading="lazy"></span>`
     : `<span class="logo-chip logo-chip--text">${esc(s.name)}</span>`;
-
-export const heroHTML = `
-<section class="hero" data-hero>
-  <canvas class="hero__flow" data-flow="light" data-interactive aria-hidden="true"></canvas>
-
-  <p class="hero__meta kicker">
-    <b>FRC ${team.number}</b><span>/</span>${team.school}<span>/</span>Bothell, WA<span class="hide-s">/</span><span class="hide-s plain">${team.coords}</span>
-  </p>
-
-  <h1 class="hero__title" aria-label="${team.tagline}">
-    <span class="hl" data-shift="-1"><span class="hl__in">We move faster</span></span>
-    <span class="hl" data-shift="1"><span class="hl__in">because we move</span></span>
-    <span class="hl hl--block" data-shift="-1"><span class="hl__in">together<i>.</i></span></span>
-  </h1>
-
-  <div class="hero__foot">
-    <div class="hero__copy">
-      <p class="hero__lead">We are FRC Team ${team.number}, SlipStream. A rookie team founded in ${team.founded} at ${team.school}, learning from the drafts of those ahead of us so we can clear the path for whoever comes next.</p>
-      <div class="hero__cta">
-        ${btn('Join the team', 'join.html')}
-        ${btn('Sponsor us', 'sponsor-us.html', { kind: 'line' })}
-      </div>
-    </div>
-    <figure class="hero__photo">
-      <div class="hero__photo-clip"><img src="img/photos/team-blockparty.jpg" width="1400" height="1050" alt="The SlipStream team with their robot Venturi on the field at PNW Block Party" fetchpriority="high"></div>
-      <figcaption><b>PNW Block Party</b> Our first event with our own robot</figcaption>
-    </figure>
-  </div>
-
-  <p class="hero__hint" aria-hidden="true"><i></i>Move your cursor. You’re the lead car.</p>
-</section>`;
-
-export const marqueeHTML = `${marquee(['FRC Team 11727', 'Rookie season 2027', 'North Creek High School', 'Bothell, Washington', 'We move faster together', 'Est. 2026'], 'marquee--purple')}`;
 
 export const rest = `
 <section class="who" id="who">
@@ -195,13 +158,15 @@ export const rest = `
 const body = `
 ${heroHTML}
 
-${marqueeHTML}
-
 ${rest}`;
 
 export default {
   home: true,
   title: 'Home',
+  head: `<link rel="stylesheet" href="css/hero.css">
+`,
+  bodyClass: 'hero-home',
+  lightFooter: true,
   description:
     'SlipStream is FRC Team 11727, a rookie FIRST Robotics Competition team founded in 2026 at North Creek High School in Bothell, Washington. We move faster because we move together.',
   body,

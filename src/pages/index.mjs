@@ -146,7 +146,7 @@ export const rest = `
 <section class="pitch" id="sponsor">
   <div class="pitch__img" aria-hidden="true"><img src="img/photos/shop-1.jpg" alt="" loading="lazy" data-parallax="0.1"></div>
   <div class="pitch__panel">
-    <h2 class="pitch__title" data-split>Become a sponsor<br>today</h2>
+    <h2 class="pitch__title" data-split>Become<br>a sponsor today</h2>
     <p data-reveal>We started this year with a blank workshop. Every motor, every sheet of polycarbonate and every entry fee since then has come from someone who decided a brand new team was worth backing.</p>
     <p data-reveal>Running a robotics team is expensive. Your sponsorship helps us build competitive robots, purchase tools and materials, and fund travel to competitions, so that cost is never the reason a student at North Creek misses out on engineering.</p>
     <div class="pitch__cta" data-reveal>

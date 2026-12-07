@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, raddy/homepage1205]
   workflow_dispatch:
 
 permissions:
@@ -18,11 +18,20 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # Live site comes from main, always.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: node build.mjs
+      # Mentor preview: the review branch is built into dist/preview/.
+      - uses: actions/checkout@v4
+        with:
+          ref: raddy/homepage1205
+          path: preview-src
+      - run: cd preview-src && node build.mjs && cp -r dist ../dist/preview
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

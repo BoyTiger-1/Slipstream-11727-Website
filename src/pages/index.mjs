@@ -10,11 +10,11 @@ const stats = [
     : { n: 3, label: 'Weeks to build robot one', note: 'Venturi, from kitbot to competition', href: 'robots.html#venturi' },
 ];
 
-const valueRows = (list, offset = 0) =>
+const valueRows = (list) =>
   list
     .map(
-      (v, i) => `<li class="value${i === 0 && offset === 0 ? ' is-open' : ''}">
-      <button type="button" aria-expanded="${i === 0 && offset === 0}">
+      (v, i) => `<li class="value">
+      <button type="button" aria-expanded="false">
         <span class="value__no">${String(i + 1).padStart(2, '0')}</span>
         <span class="value__title">${v.title}</span>
         <span class="value__x" aria-hidden="true"></span>
@@ -63,15 +63,15 @@ export const rest = `
 <section class="values" id="values">
   <div class="wrap">
     ${sectionHead({ title: 'More than a physics concept' })}
-    <p class="values__lead" data-reveal>SlipStream is our way of thinking and working together as a team.</p>
+    <p class="values__lead" data-reveal>SlipStream is our way of working together as a team.</p>
     <div class="values__grid">
       <div class="values__col" data-reveal>
-        <h3><span class="dot dot--teal"></span>STEM values</h3>
+        <h3><span class="dot dot--orange"></span>STEM values</h3>
         <ul class="values__list" data-accordion>${valueRows(stemValues)}</ul>
       </div>
       <div class="values__col" data-reveal style="--d:.12s">
-        <h3><span class="dot dot--orange"></span>Team values</h3>
-        <ul class="values__list" data-accordion>${valueRows(teamValues, 1)}</ul>
+        <h3><span class="dot dot--teal"></span>Team values</h3>
+        <ul class="values__list" data-accordion>${valueRows(teamValues)}</ul>
       </div>
     </div>
   </div>
@@ -80,7 +80,7 @@ export const rest = `
 <section class="track" id="progress" data-track>
   <div class="track__pin">
     <div class="track__head wrap">
-      ${sectionHead({ title: 'From blank workshop to the starting grid', light: true })}
+      ${sectionHead({ title: 'Our calendar', light: true })}
       <p class="track__hint">Scroll to drive ${icon.arrow}</p>
     </div>
     <div class="track__view">
@@ -109,7 +109,7 @@ export const rest = `
   <div class="wrap">
     <div class="doors__head">
       ${sectionHead({ title: 'Get in the <em>draft</em>' })}
-      <p class="doors__lead" data-reveal>Four ways onto the grid. Pick yours and we will make room.</p>
+      <p class="doors__lead" data-reveal>Choose your way onto the grid</p>
     </div>
   </div>
   <div class="doors__grid">
@@ -135,7 +135,7 @@ export const rest = `
 
 <section class="thanks">
   <div class="wrap">
-    ${sectionHead({ label: 'Thank you to our sponsors', title: 'The grid behind us' })}
+    ${sectionHead({ label: 'The grid behind us', title: 'Thank you to our sponsors' })}
   </div>
   <div class="marquee marquee--logos" data-reveal>
     <div class="marquee__run">${allSponsors.map(sponsorChip).join('')}${allSponsors.map(sponsorChip).join('')}</div>
@@ -146,7 +146,7 @@ export const rest = `
 <section class="pitch" id="sponsor">
   <div class="pitch__img" aria-hidden="true"><img src="img/photos/shop-1.jpg" alt="" loading="lazy" data-parallax="0.1"></div>
   <div class="pitch__panel">
-    <h2 class="pitch__title" data-split>Become a sponsor today.</h2>
+    <h2 class="pitch__title" data-split>Become a sponsor<br>today</h2>
     <p data-reveal>We started this year with a blank workshop. Every motor, every sheet of polycarbonate and every entry fee since then has come from someone who decided a brand new team was worth backing.</p>
     <p data-reveal>Running a robotics team is expensive. Your sponsorship helps us build competitive robots, purchase tools and materials, and fund travel to competitions, so that cost is never the reason a student at North Creek misses out on engineering.</p>
     <div class="pitch__cta" data-reveal>

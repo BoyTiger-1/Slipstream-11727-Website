@@ -108,8 +108,8 @@ function header(current) {
   <div class="menu__foot">
     <a ${ext(links.donate)} class="btn btn--light"><span>Donate</span>${icon.out}</a>
     <a ${ext(links.instagram)} aria-label="Instagram">${icon.instagram}</a>
-    <a ${ext(links.youtube)} aria-label="YouTube">${icon.youtube}</a>
     <a href="mailto:${team.email}" aria-label="Email">${icon.mail}</a>
+    <a ${ext(links.youtube)} aria-label="YouTube">${icon.youtube}</a>
   </div>
 </div>`;
 }
@@ -130,8 +130,8 @@ function footer(light = false) {
         <h3>Connect</h3>
         <ul class="footer__social">
           <li><a ${ext(links.instagram)}>${icon.instagram}<span>Instagram</span></a></li>
-          <li><a ${ext(links.youtube)}>${icon.youtube}<span>YouTube</span></a></li>
           <li><a href="mailto:${team.email}">${icon.mail}<span>Email</span></a></li>
+          <li><a ${ext(links.youtube)}>${icon.youtube}<span>YouTube</span></a></li>
         </ul>
       </div>
       <div>

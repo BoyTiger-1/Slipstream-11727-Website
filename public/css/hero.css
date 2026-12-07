@@ -67,3 +67,14 @@
   .hv *, .hv { animation: none !important; }
   .hv-band__run { animation: none; }
 }
+
+/* ── Home: values lead on one line, slanted vision text, calendar tweaks ── */
+.values__lead { max-width: none; white-space: nowrap; }
+/* the quote tilts with the box's top and bottom edges */
+.vision__in { transform: rotate(-1deg); transform-origin: 50% 50%; }
+/* calendar: no wordmark underneath, heading left-aligned with the first card */
+.track.is-pinned .track__word { display: none; }
+.track__head { width: auto; margin-inline: 0; padding-inline: var(--gutter); }
+@media (max-width: 760px) {
+  .values__lead { white-space: normal; }
+}

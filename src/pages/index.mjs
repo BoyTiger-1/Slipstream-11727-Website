@@ -3,7 +3,7 @@ import { btn, ext, icon, sectionHead, esc } from '../layout.mjs';
 import { heroHTML } from '../hero.mjs';
 
 const stats = [
-  { n: 3, label: 'Off-season events', note: 'Bordie Through Time, Girls Gen and PNW Block Party', href: 'events.html' },
+  { n: 3, label: 'Off-season events', note: 'Bordie Blast, Girls Gen and PNW Block Party', href: 'events.html' },
   { n: communityEvents.length + 4, label: 'Outreach events', note: 'In the community and across Northshore School District', href: 'impact.html' },
   team.students
     ? { n: team.students, label: 'Students', note: 'Across six subteams', href: 'team.html' }
@@ -92,8 +92,9 @@ export const rest = `
           <span class="stop__node" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
           <p class="stop__when">${p.when}</p>
           <h3 class="stop__title">${p.title}</h3>
-          ${p.img ? `<div class="stop__img"><img src="img/photos/${p.img}" alt="" loading="lazy"></div>` : `<div class="stop__img stop__img--flag" aria-hidden="true"></div>`}
+          ${p.img ? `<div class="stop__img${p.logo ? ' stop__img--logo stop__img--' + p.logo : ''}"><img src="img/${p.img.includes('/') ? p.img : 'photos/' + p.img}" alt=""${p.pos ? ` style="object-position:${p.pos}"` : ''} loading="lazy"></div>` : `<div class="stop__img stop__img--flag" aria-hidden="true"></div>`}
           <p class="stop__body">${p.body}</p>
+          ${p.sides ? `<ul class="stop__sides"><li class="stop__sides-h">Also this off-season</li>${p.sides.map((x) => `<li><a href="${x.href}"><img src="img/photos/${x.img}" alt="" loading="lazy"><span><b>${x.title}</b>${x.note}</span></a></li>`).join('')}</ul>` : ''}
           ${p.href ? `<a class="tlink tlink--light" href="${p.href}">Read more ${icon.arrow}</a>` : ''}
         </li>`
           )

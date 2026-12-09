@@ -408,10 +408,10 @@ blockquote.band__q, .vision__q { max-width: 30ch; }
 .stop__node { width: 56px; height: 56px; border-radius: 50%; background: var(--purple-deep); border: 2px solid rgba(255, 255, 255, 0.5); display: grid; place-items: center; font: 700 0.78rem/1 var(--display); letter-spacing: 0.06em; position: relative; transition: background 0.4s, border-color 0.4s, transform 0.5s var(--ease); }
 .stop.is-passed .stop__node { background: var(--orange); border-color: var(--orange); transform: scale(1.08); }
 .stop__when { font: 500 0.66rem/1 var(--display); letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-top: 22px; }
-.stop__title { font: 700 clamp(1.1rem, 1rem + 0.6vw, 1.45rem)/1.15 var(--display); text-transform: uppercase; margin-top: 10px; }
+.stop__title { font: 700 clamp(1.1rem, 1rem + 0.6vw, 1.45rem)/1.15 var(--display); text-transform: uppercase; margin-top: 10px; min-height: 3.45em; }
 .stop__img { margin-top: 16px; aspect-ratio: 16 / 10; overflow: hidden; background: var(--purple); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 26px), calc(100% - 26px) 100%, 0 100%); }
 .track.is-pinned .stop { width: clamp(280px, 30vw, 460px); }
-.track.is-pinned .stop__img { aspect-ratio: auto; height: clamp(140px, calc(100vh - 540px), 440px); }
+.track.is-pinned .stop__img { aspect-ratio: auto; height: clamp(140px, calc(100vh - 600px), 440px); }
 .stop__img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.2) brightness(0.8); transition: filter 0.6s, transform 1s var(--ease); }
 .stop.is-passed .stop__img img, .stop:hover .stop__img img { filter: none; }
 .stop:hover .stop__img img { transform: scale(1.06); }
@@ -459,7 +459,7 @@ blockquote.band__q, .vision__q { max-width: 30ch; }
 .door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1.2s var(--ease); }
 .door::before { content: ''; position: absolute; inset: 0; background: #4fc8e2; opacity: 0.84; z-index: -1; transition: opacity 0.5s; }
 .door:nth-child(even)::before { background: #33b4d0; }
-.door:hover::before, .door:focus-visible::before { opacity: 0.5; }
+.door:hover::before, .door:focus-visible::before { opacity: 0.4; }
 .door:hover img { transform: scale(1.08); }.door__txt { padding: clamp(20px, 2.6vw, 36px); width: 100%; }
 .door h3 { font: 900 clamp(1.4rem, 1rem + 1.4vw, 2.2rem)/1.05 var(--display); text-transform: uppercase; margin: 12px 0 12px; }
 .door p { font-size: 0.98rem; line-height: 1.5; max-width: 30ch; }
@@ -820,3 +820,22 @@ a.rrow:hover .rrow__no { color: var(--orange); }
   .intro .intro-screen { display: none; }
 }
 @media print { .header, .lap, .menu, canvas, .intro-screen { display: none !important; } }
+
+
+/* Sponsor logo legibility tweaks */
+img[src$="argosy.png"] { filter: grayscale(1) brightness(0.7) contrast(3); }
+img[src$="fey-grey.png"] { filter: brightness(0.75) contrast(2.5); }
+img[src$="electroimpact.png"] { image-rendering: -webkit-optimize-contrast; filter: contrast(1.15); }
+.scard:has(img[src$="triton.png"]), .logo-chip:has(img[src$="triton.png"]) { background: #020606; padding: 0; overflow: hidden; }
+img[src$="home-depot.png"] { transform: scale(1.25); }
+
+.stop__img--logo img { object-fit: contain; padding: 14px; filter: none; }
+.stop__img--light { background: #fff; }
+
+.stop__sides { list-style: none; margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, 0.2); display: grid; gap: 8px; }
+.stop__sides-h { font: 500 0.62rem/1 var(--display); letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); }
+.stop__sides a { display: flex; gap: 12px; align-items: center; color: #fff; text-decoration: none; }
+.stop__sides img { width: 56px; height: 36px; object-fit: cover; flex: none; }
+.stop__sides span { font-size: 0.85rem; line-height: 1.3; color: rgba(255, 255, 255, 0.8); }
+.stop__sides b { display: block; font: 700 0.8rem/1.2 var(--display); letter-spacing: 0.06em; text-transform: uppercase; color: #fff; }
+.stop__sides a:hover b { color: var(--orange); }

@@ -21,14 +21,14 @@ ${pageHero({
     <p class="lede" data-reveal>As a proud rookie FRC team we are embarking on an exciting journey of innovation, teamwork, and engineering excellence. We gained hands-on experience in robotics design, programming, CAD, fabrication, business operations, and community outreach while building a culture of collaboration and continuous learning.</p>
     <p data-reveal>Although we are new to FRC, we are driven by a passion to create meaningful impact in our school and community while inspiring the next generation of STEM leaders.</p>
     <nav class="pills" data-reveal aria-label="Events on this page">
-      <a href="#bordie">Bordie Through Time</a><a href="#girls-gen">Girls Gen</a><a href="#block-party">PNW Block Party</a>
+      <a href="#bordie">Bordie Blast</a><a href="#girls-gen">Girls Gen</a><a href="#block-party">PNW Block Party</a>
     </nav>
   </div>
 </section>
 
 <section class="sec sec--mist event" id="bordie">
   <div class="wrap">
-    ${sectionHead({ no: '01', label: 'Hosted by Robototes', title: 'Bordie Through Time' })}
+    ${sectionHead({ no: '01', label: 'Hosted by Robototes', title: 'Bordie Blast' })}
     <div class="split split--flip">
       <figure class="frame" data-reveal="clip">
         <img src="img/photos/bordie-gravi.jpg" alt="Robot 9988 Gravi-Tee-Rex on its cart" loading="lazy">
@@ -115,6 +115,6 @@ ${pageHero({
 export default {
   title: 'Off-season events',
   description:
-    'SlipStream 11727 at Bordie Through Time, Girls Gen and PNW Block Party: our first off-season as a rookie FRC team.',
+    'SlipStream 11727 at Bordie Blast, Girls Gen and PNW Block Party: our first off-season as a rookie FRC team.',
   body,
 };

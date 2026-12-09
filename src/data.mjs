@@ -14,7 +14,7 @@ export const team = {
   founded: 2026,
   coords: '47.8244° N  122.1828° W',
   tagline: 'We move faster because we move together.',
-  students: null, // ← set to a number (e.g. 32) to show a student count on the home page
+  students: 40,
 };
 
 export const links = {
@@ -53,6 +53,7 @@ export const tiers = [
     amount: '$5,000+',
     sponsors: [
       { name: 'Apple', url: 'https://apple.com', logo: 'apple.png' },
+      { name: 'NASA', url: 'https://www.nasa.gov', logo: 'nasa.svg' },
       { name: 'Argosy Foundation', url: 'https://www.argosyfnd.org/partner-stories/first', logo: 'argosy.png' },
     ],
   },
@@ -60,8 +61,9 @@ export const tiers = [
     name: 'Podium',
     amount: '$2,500+',
     sponsors: [
-      { name: 'Fluke', url: 'https://fluke.com', logo: null },
+      { name: 'Fluke', url: 'https://fluke.com', logo: 'fluke.svg' },
       { name: 'Boeing', url: 'https://boeing.com', logo: 'boeing.png' },
+      { name: 'Electroimpact', url: 'https://www.electroimpact.com', logo: 'electroimpact.png' },
     ],
   },
   { name: 'Pitwall', amount: '$1,000+', sponsors: [] },
@@ -71,14 +73,14 @@ export const tiers = [
     sponsors: [
       { name: 'The Home Depot', url: 'https://www.homedepot.com/', logo: 'home-depot.png' },
       { name: 'Banner Bank', url: 'https://www.bannerbank.com/', logo: 'banner-bank.png' },
-      { name: 'Triton Homes', url: null, logo: null },
+      { name: 'Triton Homes', url: null, logo: 'triton.png' },
     ],
   },
   {
     name: 'Paddock',
     amount: '$100+',
     sponsors: [
-      { name: 'Safeway', url: 'https://safeway.com', logo: null },
+      { name: 'Safeway', url: 'https://safeway.com', logo: 'safeway.svg' },
       { name: 'Fey & Grey Orthodontics', url: 'https://www.feyandgrey.com/', logo: 'fey-grey.png' },
     ],
   },
@@ -123,6 +125,20 @@ export const teamValues = [
 // Home page "Our progress" track. Keep them in the order they happened.
 export const progress = [
   {
+    when: 'May 2025 – March 2026',
+    title: 'Advocacy for FIRST at North Creek',
+    body: 'Advocated for FIRST Robotics at the state, district and school level. Through persistence and collaboration, helped establish North Creek High School’s first FRC team.',
+    img: 'brand/first-logo.png',
+    logo: 'light',
+  },
+  {
+    when: 'July – August 2026',
+    title: 'Summer training and infrastructure development',
+    body: 'Gained hands-on robotics experience through training and mentorship from the FIRST community.',
+    img: 'summer-training.jpg',
+    pos: '50% 30%',
+  },
+  {
     when: '2026',
     title: 'Green flag',
     body: 'SlipStream is founded at North Creek High School. New team, new season, building from scratch.',
@@ -142,37 +158,33 @@ export const progress = [
     href: 'robots.html#venturi',
   },
   {
-    when: 'Off-season',
-    title: 'Bordie Through Time',
-    body: 'Our drive crew ran 9988 Gravi-Tee-Rex with Team 9450 and reached playoffs on the 4th-seeded alliance.',
-    img: 'bordie-gravi.jpg',
-    href: 'events.html#bordie',
-  },
-  {
-    when: 'Off-season',
-    title: 'Girls Gen',
-    body: 'Shadowing Team 9450 in the pits and field-side, hosted by Bear Metal.',
-    img: 'gg-queue.jpg',
-    href: 'events.html#girls-gen',
-  },
-  {
-    when: 'Off-season',
+    when: 'Oct 2026 · Off-season',
     title: 'PNW Block Party',
-    body: 'Our first competition with our own robot, Venturi, hosted by 2910 Jack in the Bot.',
+    body: 'Our first competition with our own robot. We brought Venturi, the first robot we ever built, to the event hosted by 2910 Jack in the Bot.',
     img: 'team-blockparty.jpg',
     href: 'events.html#block-party',
+    sides: [
+      { title: 'Bordie Blast', note: 'Drive crew on 9988 Gravi-Tee-Rex, 4th-seed playoffs', img: 'bordie-gravi.jpg', href: 'events.html#bordie' },
+      { title: 'Girls Gen', note: 'Shadowed Team 9450 in the pits', img: 'gg-queue.jpg', href: 'events.html#girls-gen' },
+    ],
   },
   {
-    when: 'In progress',
+    when: 'Nov 2026',
     title: 'Swervie',
     body: 'Swerve modules assembled, tubes cut, electronics in hand. Krakens and a bellypan are next.',
-    img: 'swervie-2.jpg',
+    img: 'swerve-chassis.jpg',
     href: 'robots.html#swervie',
+  },
+  {
+    when: 'Dec 2026',
+    title: 'Mock Kickoff',
+    body: 'A full rehearsal of kickoff day, so we are ready when the real game is revealed.',
+    img: null,
   },
   {
     when: 'Jan 2027',
     title: 'Kickoff',
-    body: 'Our rookie season starts the moment the new game is revealed.',
+    body: 'Getting ready for BIOCORE. Our rookie season starts the moment the new game is revealed.',
     img: null,
     flag: true,
   },
